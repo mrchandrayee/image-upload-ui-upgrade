@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7fb">
+  <title>Image Upload UI Upgrade</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <h1>IMAGE UPLOAD UI UPGRADE</h1>
+      <p>HTML | CSS | JS</p>
+    </header>
+
+    <section class="demo-section">
+      <h2>BASIC IMAGE UPLOAD</h2>
+      <div class="upload-card basic-card">
+        <label class="basic-drop" for="basicFile" tabindex="0" role="button" aria-label="Choose an image file">
+          <span class="image-symbol"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><circle cx="9" cy="9" r="1.5"/><path d="m20 15-5-5L5 20"/></svg></span>
+          <strong>Click to Upload</strong>
+          <small>or drag and drop your image here</small>
+          <span class="choose-btn">Choose File</span>
+        </label>
+        <input id="basicFile" class="file-input" type="file" accept="image/*">
+        <div id="basicResult" class="file-result" hidden>
+          <img class="file-thumb" alt="Selected image preview">
+          <div class="file-info"><strong class="file-name"></strong><span class="file-status">Ready to upload</span><div class="progress-track"><i></i></div></div>
+          <button class="remove-file" aria-label="Remove selected file">×</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="demo-section premium-section">
+      <h2>PREMIUM IMAGE UPLOAD</h2>
+      <div class="upload-card premium-card">
+        <label class="premium-drop" for="premiumFile" tabindex="0" role="button" aria-label="Choose or drop an image">
+          <span class="upload-art">
+            <span class="mini-image"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><circle cx="9" cy="9" r="1.5"/><path d="m20 15-5-5L5 20"/></svg></span>
+            <span class="cloud"><svg viewBox="0 0 24 24"><path d="M7 18a5 5 0 0 1-.7-9.95A6.5 6.5 0 0 1 18.8 9 4.5 4.5 0 0 1 18 18Z"/><path d="M12 15V9m-3 3 3-3 3 3"/></svg></span>
+          </span>
+          <strong>Drag &amp; Drop Your Image</strong>
+          <small>or click below to browse files</small>
+          <span class="premium-choose">Choose File</span>
+          <small class="file-hint">PNG, JPG, GIF up to 10MB</small>
+        </label>
+        <input id="premiumFile" class="file-input" type="file" accept="image/png,image/jpeg,image/gif,image/webp">
+        <div id="premiumResult" class="premium-result" hidden>
+          <img class="file-thumb" alt="Selected image preview">
+          <div class="file-info"><strong class="file-name"></strong><span class="file-status">Uploading...</span><div class="progress-track"><i></i></div></div>
+          <button class="remove-file" aria-label="Remove selected file">×</button>
+          <div class="progress-label">0%</div>
+        </div>
+      </div>
+    </section>
+    <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
